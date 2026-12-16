@@ -35,6 +35,7 @@
 - [Build With Us](https://www.cosmosintelligence.org/join/): Join CosmosIntelligence and contribute to Space Buddy, AI astronomy, research, citizen science, business development, marketing, partnerships and more.
 - [Contributor Roles](https://www.cosmosintelligence.org/join/roles/): Explore technical and nontechnical CosmosIntelligence and Space Buddy roles in research, citizen science, business development, marketing and AI.
 - [Contributors](https://www.cosmosintelligence.org/contributors/): Learn how CosmosIntelligence credits contributors across research, product, citizen science, business, content and community work.
+- [Careers](https://www.cosmosintelligence.org/careers/): Remote internships with CosmosIntelligence and FloLabs in space science, machine learning, computer vision, quantum engineering and open-source research.
 
 ## Reference
 

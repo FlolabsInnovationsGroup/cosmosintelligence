@@ -144,7 +144,7 @@ def metadata(meta, faq=None):
     <meta name="twitter:image" content="{OG_IMAGE}"><meta name="twitter:image:alt" content="{esc(OG_IMAGE_ALT, quote=True)}">
     <script type="application/ld+json">{ld}</script>'''
 
-LLMS_SECTIONS = [('Research', ('/why-cosmosintelligence/', '/research')), ('Space Buddy', ('/product/', '/demos/')), ('Participate', ('/citizen-science/', '/join/', '/contributors/')), ('Reference', ('/faq/', '/sources/'))]
+LLMS_SECTIONS = [('Research', ('/why-cosmosintelligence/', '/research')), ('Space Buddy', ('/product/', '/demos/')), ('Participate', ('/citizen-science/', '/join/', '/careers/', '/contributors/')), ('Reference', ('/faq/', '/sources/'))]
 
 def llms_txt(pages):
     out = ['# CosmosIntelligence', '', '> ' + SITE['home_description'] + ' ' + INDEPENDENCE, '', f'- [CosmosIntelligence home]({ORIGIN}/): {pages[0][0]["meta_description"]}' if pages[0][0]['slug'] == '/' else '']
